@@ -1,0 +1,22 @@
+# 超过 GitHub 100MB 硬限制的原文件（同名 .zip 已保留，解压后即可还原）
+ChinaCrime.csv
+data/raw/NYPD_Complaint_Data_Historic.csv
+
+# 本地环境、大型第三方数据、论文与审稿材料
+pygam_env/
+foursquare-user-dataset-master/
+papper/
+翻译/
+AI审稿建议/
+终稿修改/
+*.docx
+*.pdf
+
+# 体积大的中间结果
+outputs/gnn_crime_results/
+outputs/nyc_crime_map.html
+
+# 系统/IDE
+.idea/
+__pycache__/
+Thumbs.db
